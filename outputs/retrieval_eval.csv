@@ -1,0 +1,12 @@
+query,target_category,relevant_in_top5,precision_at_5
+when does the mid-term exam start,Exams,5,1.0
+roll number slip collection,Exams,5,1.0
+assignment submission deadline on LMS,Assignments/Projects,5,1.0
+project proposal presentation,Assignments/Projects,5,1.0
+fee challan last date,Fees,5,1.0
+late fee fine installment,Fees,5,1.0
+class rescheduled timetable change,Classes/Timetable,5,1.0
+hackathon registration,Events,5,1.0
+career fair seminar,Events,5,1.0
+scholarship application,General/Administration,5,1.0
+office closed holiday,General/Administration,1,0.2

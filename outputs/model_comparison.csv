@@ -1,0 +1,7 @@
+model,best_param,val_macro_f1,test_accuracy,macro_P,macro_R,macro_F1,weighted_P,weighted_R,weighted_F1,cv5_macroF1_mean,cv5_macroF1_std
+NB + BoW unigram,alpha=0.5,1.0,0.9867,0.9872,0.9881,0.9872,0.9877,0.9867,0.9867,0.9978,0.0044
+NB + BoW uni+bigram,alpha=0.01,1.0,0.9867,0.9872,0.9881,0.9872,0.9877,0.9867,0.9867,0.9976,0.0048
+NB + TF-IDF unigram,alpha=0.3,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.9978,0.0044
+NB + TF-IDF uni+bigram,alpha=0.01,1.0,0.9867,0.9872,0.9881,0.9872,0.9877,0.9867,0.9867,0.9976,0.0048
+LR + TF-IDF unigram,C=0.5,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.9976,0.0048
+LR + TF-IDF uni+bigram,C=0.1,1.0,0.9867,0.9889,0.9861,0.987,0.9876,0.9867,0.9866,0.993,0.0139

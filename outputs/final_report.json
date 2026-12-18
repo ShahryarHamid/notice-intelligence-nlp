@@ -1,0 +1,93 @@
+{
+  "final_model": "NB + TF-IDF unigram",
+  "classification_report": {
+    "Assignments/Projects": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Classes/Timetable": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 14.0
+    },
+    "Events": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Exams": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 13.0
+    },
+    "Fees": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "General/Administration": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 75.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 75.0
+    }
+  },
+  "most_confused_pairs": {
+    "NB + BoW unigram": [
+      [
+        "Classes/Timetable",
+        "Assignments/Projects",
+        1
+      ]
+    ],
+    "NB + BoW uni+bigram": [
+      [
+        "Classes/Timetable",
+        "Assignments/Projects",
+        1
+      ]
+    ],
+    "NB + TF-IDF unigram": [],
+    "NB + TF-IDF uni+bigram": [
+      [
+        "Classes/Timetable",
+        "Assignments/Projects",
+        1
+      ]
+    ],
+    "LR + TF-IDF unigram": [],
+    "LR + TF-IDF uni+bigram": [
+      [
+        "Events",
+        "Classes/Timetable",
+        1
+      ]
+    ]
+  },
+  "corpus": {
+    "raw": 500,
+    "after_dedupe": 500,
+    "train": 350,
+    "val": 75,
+    "test": 75
+  }
+}
